@@ -6,12 +6,12 @@ This component implements the algorithmic definition and computational blueprint
 
 The script renders a high-resolution 1:1 engineering blueprint containing the following key structural details:
 * **Real Electrode Envelope (1:1 Scale):** A symmetric cross-sectional view of the asymmetric surface of revolution profile tracking the analytical function bounds up to the maximum diameter station.
-* **Workshop Dimensioning System:** Real-time generation of tolerance indicators including the maximum outer diameter (\(\varnothing\) 12.40 mm), total longitudinal cutting depth (\(\Delta X\) Drop: 4.38 mm), and the capillary micro-orifice expansion (\(\varnothing\) 0.431 mm) at the focal core.
+* **Workshop Dimensioning System:** Real-time generation of tolerance indicators including the maximum outer diameter ($\(\varnothing\)$ 12.40 mm), total longitudinal cutting depth ($\(\Delta X\)$ Drop: 4.38 mm), and the capillary micro-orifice expansion ($\(\varnothing\)$ 0.431 mm) at the focal core.
 
 ## 🛠️ Technical Details & Specifications
 
 * **Mathematical Foundations:** Evaluates the boundary curve coordinates via the exact variational asymmetric surface of revolution equation:
-  \[r_{\text{transverse}} = \sqrt{a^{4/3} \cdot x^{2/3} - x^2}\]
+  $\[r_{\text{transverse}} = \sqrt{a^{4/3} \cdot x^{2/3} - x^2}\]$
   safeguarding the mesh grid spacing near the origin to eliminate mathematical singularities or NaN anomalies.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Employs precise 2D vector annotations and aspect-ratio locking (`ax.set_aspect('equal')`) to ensure the visual rendering acts as an authentic dimensional reference for the lathe operator.
